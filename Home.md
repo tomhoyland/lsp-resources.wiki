@@ -17,7 +17,24 @@ A simple and memorable illustration to guide questioning, inquiry, and curiosity
 <img width="800" alt="LSP-CuriosityCorridor-0-3-1" src="https://github.com/user-attachments/assets/ceb46d24-7467-4b7c-b877-d3aa1dcc8e18" />
 
 
-### How to use it.
+### How it works
+
+The Curiosity Corridor provides a flow and hierarchy of questions to guide participants from broad themes and metaphors to specific details, helping to generate insights and, where appropriate, connect to more literal, real-world experiences.
+
+This flow moves through three levels of granularity: Model > Zone > Brick.
+
+It enables facilitators to:
+* Start wide, gaining context and identifying themes
+* Zoom into areas of interest to deepen understanding
+* Clarify detail and surface insight at the most granular level
+* Optionally transition from metaphor to real-world relevance
+
+This flow ensures conversations stay grounded, curious, and participant-led, allowing insight to emerge naturally and at the right depth. 
+Remember: Context matters. If the Curiosity Corridor doesn't work for you, your clients or context - change it, adapt it or discard it.
+
+
+### How to use it
+
 1. Use the Curiosity Corridor and its questions to navigate and explore a model created by an individual or a group.
 2. Start with the ‘wider’ opening questions on the left side of the corridor. These often surface metaphors.
 3. As insights and metaphors are surfaced, move deeper into the corridor - probing and zooming in on specific areas, 
