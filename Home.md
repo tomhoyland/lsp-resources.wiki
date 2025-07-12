@@ -38,8 +38,8 @@ Remember: Context matters. If the Curiosity Corridor doesn't work for you, your 
 ### How to use it
 
 1. Use the Curiosity Corridor and its questions to navigate and explore a model created by an individual or a group.
-2. For a **Model** Start with the ‘wider’ opening questions on the left side of the corridor. These often surface metaphors.
-3. As insights and metaphors are surfaced, move deeper into the corridor - probing and zooming in on specific **Zones**, areas, sections, or spaces within the model.
+2. For a **Model** start with the ‘wider’ opening questions on the left side of the corridor. These often surface metaphors.
+3. As insights and metaphors are revealed, move deeper into the corridor - probing and zooming in on specific **Zones**, areas, sections, or spaces within the model.
 4. To uncover further insights, focus on particular points, parts, or **Bricks** and clarify their significance, importance and any meaning.
 5. With this understanding in place, shift the conversation from the metaphorical meaning of the model to the literal, with any real-world parallels using the Real World Example questions.
 6. Finally, work with the individual or group to decide what happens next - whether that’s deeper discussion and exploration, a concrete action or decision, or simply recognising that this new understanding is enough for now.
