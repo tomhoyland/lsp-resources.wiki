@@ -1,0 +1,37 @@
+# Lego Serious Play Resources
+
+A collection of resources, notes and assets to support facilitators and participants during Lego Serious Play activities.
+
+#### Disclaimer
+
+LEGO® and LEGO® SERIOUS PLAY® are trademarks of the LEGO Group of companies, which does not sponsor, authorize, or endorse this illustration. Resources, illustrations and work in this repository is independently developed and inspired by the LEGO® SERIOUS PLAY® method.
+
+## Curiosity Corridor
+
+### Downloads
+1. PDF One Pager: https://github.com/tomhoyland/lsp-resources/blob/main/LSP-CuriosityCorridor.pdf
+
+### What is it?
+A simple and memorable illustration to guide questioning, inquiry, and curiosity when revealing, unpacking, and understanding metaphors created by participants during LEGO® SERIOUS PLAY® activities. While the illustration is optimised for exploring Individual Models, it can also be adapted for use with Shared Models and Landscape Models.
+
+<img width="800" alt="LSP-CuriosityCorridor-0-3-1" src="https://github.com/user-attachments/assets/ceb46d24-7467-4b7c-b877-d3aa1dcc8e18" />
+
+
+### How to use it.
+1. Use the Curiosity Corridor and its questions to navigate and explore a model created by an individual or a group.
+2. Start with the ‘wider’ opening questions on the left side of the corridor. These often surface metaphors.
+3. As insights and metaphors are surfaced, move deeper into the corridor - probing and zooming in on specific areas, 
+4. sections, or spaces within the model.
+5. To uncover further insights, focus on particular points, parts, or bricks and clarify their significance, importance and any meaning.
+6. With this understanding in place, shift the conversation from the metaphorical meaning of the model to the literal, with any real-world parallels using the Real World Example questions.
+7. Finally, work with the individual or group to decide what happens next - whether that’s deeper discussion and exploration, a concrete action or decision, or simply recognising that this new understanding is enough for now.
+
+### Acknowledgements and References
+Questions and concepts are inspired and adapted from: Fearne, M. (2020) The LSP Method: How to Engage People and Spark Insights Using the LEGO® Serious Play® Method. Lioncrest Publishing. 
+
+The above model was developed during a LEGO® Serious Play® Facilitator training course delivered by Robin Hackshall 1st - 2nd July 2025 in Wakefield, England, United Kingdom.
+
+Special thanks to the following who have provided peer review and feedback during development.
+
+* [Robin Hackshall](https://www.linkedin.com/in/thelspcoach)
+* [Michael Forni](https://www.linkedin.com/in/michaelforni/)
